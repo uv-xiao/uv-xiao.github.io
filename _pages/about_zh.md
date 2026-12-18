@@ -49,7 +49,7 @@ social: true
 
 **编译优化与 LLM 系统。**
 
-- [EggMind](https://arxiv.org/abs/2604.17364) 使用大模型生成 equality-saturation 优化策略。
+- [EggMind](https://openreview.net/forum?id=8fwlTxDgf1)（ICLR 2027）使用大模型合成可复用的 equality-saturation 优化策略。
 - [IntelliC](https://github.com/uv-xiao/IntelliC) 研究面向人与模型协作的可检查编译表示。
 - [Spine](https://github.com/arch-of-shadow/spine) 以验证边界组织设计意图、架构、编译器、硬件与执行证据之间的协同生成。
 - [PTO Runtime](https://github.com/hw-native-sys/simpler) 面向 Ascend 芯片和灵衢 SuperPod，支持编译任务图的动态算子融合与分布式执行。

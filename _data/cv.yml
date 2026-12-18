@@ -44,7 +44,7 @@
       - "<strong>Current kernel model and agent work.</strong> At ByteDance Seed, I create an extensible benchmark of kernel programming and optimization tasks for dataflow-architecture chips, develop a layered knowledge and skill system across multiple compilation paths, and build full-spectrum data collection and training workflows for continual model evolution. The ultimate goal is a methodology and workflow that enable models and agents to rapidly acquire expert-level kernel optimization capabilities for new chip architectures."
       - "<strong>Architecture description and exploration.</strong> I combine compiler analysis, formal methods, and architecture DSLs to represent and search design spaces while connecting customized hardware capabilities to programmable software. ISAMORE (<a href='https://doi.org/10.1145/3779212.3790162'>DOI</a>) discovers reusable custom instructions by anti-unifying equivalent program fragments; ScaleISA (<a href='https://doi.org/10.1145/3845814.3850048'>DOI</a>, ASPLOS 2027) extends ISAMORE to MLIR and identifies scalable instructions with multi-level e-graph anti-unification; Cayman (<a href='https://doi.org/10.1109/DAC63849.2025.11132875'>DOI</a>) identifies accelerator opportunities in complete applications while co-optimizing control flow and data access; APS (<a href='https://doi.org/10.1109/ICCAD66269.2025.11240817'>DOI</a>, <a href='https://github.com/pku-liang/APS'>GitHub</a>) and Aquas (<a href='/assets/pdf/aquas_iccad.pdf'>ICCAD 2026</a>) describe customized architectures through DSLs and expose them through complete hardware/software compiler stacks."
       - "<strong>Chip DSL and compilation.</strong> I create DSLs and intermediate representations at multiple abstraction levels, then develop compilation and synthesis passes that optimize timing, microarchitecture, implementation selection, mapping, and scheduling. Hector (<a href='https://doi.org/10.1145/3508352.3549370'>DOI</a>, <a href='https://github.com/pku-liang/Hector'>GitHub</a>) provides multi-level MLIR foundations; Cement (<a href='https://doi.org/10.1145/3626202.3637561'>DOI</a>) and Cement2 (<a href='https://arxiv.org/abs/2511.15073'>preprint</a>) introduce cycle-deterministic DSL and temporal-transaction abstractions; Clay (<a href='https://doi.org/10.1109/ICCAD66269.2025.11240669'>DOI</a>) makes ASIP instructions microarchitecture-aware; SkyEgg (<a href='https://arxiv.org/abs/2511.15323'>preprint</a>) jointly optimizes implementation selection and scheduling with e-graphs."
-      - "<strong>Compiler optimization and LLM systems.</strong> I explore LLMs for compiler and hardware-software co-design workflows, together with compiler and system support for LLM workloads. EggMind (<a href='https://arxiv.org/abs/2604.17364'>preprint</a>) synthesizes equality-saturation strategies; IntelliC (<a href='https://github.com/uv-xiao/IntelliC'>GitHub</a>) studies inspectable representations for human-model compilation; Spine (<a href='https://github.com/arch-of-shadow/spine'>GitHub</a>) organizes verification-bounded cross-layer co-synthesis; PTO Runtime (<a href='https://github.com/hw-native-sys/simpler'>GitHub</a>) supports dynamic kernel fusion and distributed execution of compiled task graphs on Ascend chips and LingQu SuperPods; Hive (<a href='https://arxiv.org/abs/2604.17353'>preprint</a>) provides multi-agent inference infrastructure."
+      - "<strong>Compiler optimization and LLM systems.</strong> I explore LLMs for compiler and hardware-software co-design workflows, together with compiler and system support for LLM workloads. EggMind (<a href='https://openreview.net/forum?id=8fwlTxDgf1'>OpenReview</a>, ICLR 2027) synthesizes reusable equality-saturation strategies; IntelliC (<a href='https://github.com/uv-xiao/IntelliC'>GitHub</a>) studies inspectable representations for human-model compilation; Spine (<a href='https://github.com/arch-of-shadow/spine'>GitHub</a>) organizes verification-bounded cross-layer co-synthesis; PTO Runtime (<a href='https://github.com/hw-native-sys/simpler'>GitHub</a>) supports dynamic kernel fusion and distributed execution of compiled task graphs on Ascend chips and LingQu SuperPods; Hive (<a href='https://arxiv.org/abs/2604.17353'>preprint</a>) provides multi-agent inference infrastructure."
     diagram:
       current_work:
         title: "Internship topic: Agent for automated chip-kernel optimization across new domains and long-horizon tasks"
@@ -81,7 +81,7 @@
             - "workflows; compiler/runtime systems"
             - "support LLM execution."
           works:
-            - { name: EggMind, tag: "preprint", link: "https://arxiv.org/abs/2604.17364" }
+            - { name: EggMind, tag: "ICLR '27", link: "https://openreview.net/forum?id=8fwlTxDgf1" }
             - { name: IntelliC, tag: "GitHub", link: "https://github.com/uv-xiao/IntelliC" }
             - { name: Spine, tag: "GitHub", link: "https://github.com/arch-of-shadow/spine" }
             - { name: PTO Runtime, tag: "GitHub", link: "https://github.com/hw-native-sys/simpler" }
@@ -89,16 +89,16 @@
 - title: Selected Publications
   type: time_table
   contents:
+    - title: "EggMind: Taming Equality Saturation by Synthesizing Reusable Strategies"
+      institution: ICLR 2027
+      year: 2027
+      description:
+        - "Chenyun Yin*, Youwei Xiao*, Yuze Luo, Yuyang Zou, Yun Liang (*Equal contribution)"
     - title: "ScaleISA: Customizing Scalable Instructions via Multi-Level E-Graph Anti-Unification"
       institution: ASPLOS 2027
       year: 2027
       description:
         - "Yitian Sun, Youwei Xiao, Yuyang Zou, Chenyun Yin, Yun Liang"
-    - title: "LLM-Guided Strategy Synthesis for Scalable Equality Saturation"
-      institution: arXiv preprint
-      year: 2026
-      description:
-        - "Chenyun Yin*, Youwei Xiao*, Yuze Luo, Yuyang Zou, Yun Liang (*Equal contribution)"
     - title: "Hive: A Multi-Agent Infrastructure for Algorithm- and Task-Level Scaling"
       institution: arXiv preprint
       year: 2026

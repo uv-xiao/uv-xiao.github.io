@@ -6,6 +6,7 @@ img:
 importance: 2
 category: research
 related_papers:
+  - yin2027eggmind
   - yin2026eggmind
   - xiao2026eggmind
 ---

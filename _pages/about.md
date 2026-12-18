@@ -49,7 +49,7 @@ My current work creates an **extensible benchmark of kernel programming and opti
 
 **Compiler optimization and LLM systems.**
 
-- [EggMind](https://arxiv.org/abs/2604.17364) synthesizes equality-saturation strategies with LLM guidance.
+- [EggMind](https://openreview.net/forum?id=8fwlTxDgf1) (ICLR 2027) synthesizes reusable equality-saturation strategies with LLM guidance.
 - [IntelliC](https://github.com/uv-xiao/IntelliC) studies inspectable compiler representations for human-model collaboration.
 - [Spine](https://github.com/arch-of-shadow/spine) organizes verification-bounded co-synthesis across design intent, architecture, compiler, hardware, and execution evidence.
 - [PTO Runtime](https://github.com/hw-native-sys/simpler) supports dynamic kernel fusion and distributed execution of compiled task graphs on Ascend chips and LingQu SuperPods.
