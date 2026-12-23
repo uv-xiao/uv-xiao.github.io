@@ -45,7 +45,8 @@ My current work creates an **extensible benchmark of kernel programming and opti
 
 - [Hector](https://github.com/pku-liang/Hector) provides a multi-level MLIR foundation for hardware synthesis.
 - [Cement](https://github.com/pku-liang/Cement) couples the cycle-deterministic CmtHDL DSL with the CmtC compiler for timing analysis and control synthesis.
-- Clay and SkyEgg automate microarchitecture-aware implementation selection and scheduling.
+- Clay automates microarchitecture-aware ASIP instruction customization.
+- [SkyEgg](/assets/pdf/skyegg_asplos27.pdf) (ASPLOS 2027) jointly optimizes heterogeneity-aware implementation selection and scheduling with e-graphs.
 
 **Compiler optimization and LLM systems.**
 

@@ -1,15 +1,15 @@
 ---
 layout: page
 title: SkyEgg
-description: Joint implementation selection and scheduling using e-graphs
+description: Heterogeneity-aware hardware synthesis via equality saturation
 img:
 importance: 3
 category: research
 related_papers:
-  - xiao2025skyeggjointimplementationselection
+  - zou2027skyegg
 ---
 
-**SkyEgg** is a hardware synthesis framework that jointly optimizes implementation selection and scheduling using e-graphs. It overcomes the suboptimality of sequential HLS phases by representing both algebraic rewrites and hardware implementations as rewrite rules.
+**SkyEgg** is a heterogeneity-aware hardware synthesis framework that jointly optimizes implementation selection and scheduling using e-graphs. It overcomes the suboptimality of sequential HLS phases by representing both algebraic rewrites and hardware implementations as rewrite rules.
 
 ```text
 +----------------------------------------------------------------+
