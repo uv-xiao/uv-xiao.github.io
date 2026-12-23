@@ -103,7 +103,7 @@
       institution: ASPLOS 2027
       year: 2027
       description:
-        - "Yuyang Zou, Youwei Xiao, Yitian Sun, Yun Liang"
+        - "Yuyang Zou*, Youwei Xiao*, Yitian Sun, Yun Liang (*共同一作)"
     - title: "Hive: A Multi-Agent Infrastructure for Algorithm- and Task-Level Scaling"
       institution: arXiv 预印本
       year: 2026
