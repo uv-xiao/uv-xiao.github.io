@@ -45,7 +45,7 @@ social: true
 
 - [Hector](https://github.com/pku-liang/Hector)（ICCAD 2022）为硬件综合提供多层次 MLIR 基础。
 - [Cement](https://github.com/pku-liang/Cement)（FPGA 2024）将周期确定的 CmtHDL 领域专用语言与具备时序分析、控制综合能力的 CmtC 编译器结合。
-- [Clay](https://doi.org/10.1109/ICCAD66269.2025.11240669)（ICCAD 2025）自动化微架构感知的 ASIP 指令定制。
+- [Clay](/projects/clay/)（ICCAD 2025）自动化微架构感知的 ASIP 指令定制。
 - [SkyEgg](/assets/pdf/skyegg_asplos27.pdf)（ASPLOS 2027）使用 e-graph 联合优化异构感知的实现选择与调度。
 
 **编译优化与 LLM 系统。**
