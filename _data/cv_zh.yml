@@ -32,109 +32,69 @@
       location: 中国北京
       year: 2026 年 6 月 - 至今
       description:
-        - "创建面向数据流架构芯片、覆盖算子编程与优化任务的可扩展 Benchmark。"
-        - "构建多编译路径的分层知识与技能系统，以及全场景的数据采集与训练工作流，以持续演进模型能力。"
-        - "最终目标是构建一套方法与流程，使模型与智能体能够快速具备面向新芯片架构的专家级算子优化能力。"
+        - "围绕数据流等新型芯片架构，构建端到端的 Agent 与后训练体系，贯通评测环境、芯片工具链、测试时扩展（TTS）与模型训练。"
+        - "系统侧：开发覆盖真实芯片与同构虚拟芯片的可扩展评测基准（内置机械防作弊、理论峰值评分与数值精度校验），以及经真实硅片校准的微架构仿真器与 Lean 4 形式化验证闭环。"
+        - "模型侧：将分层硬件知识、Playbook 与 Copilot 式测试时扩展，与 SFT、合模、在线蒸馏（OPD）及真卡 RL 深度结合，并通过多 Agent 实验与异构资源编排实现持续迭代。"
+        - "目标：沉淀可复用的方法论与工程体系，让模型与 Agent 在新芯片架构上快速获得专家级的编程、验证与优化能力。"
 
 - title: 研究方向
   type: research_story
   contents:
     paragraphs:
       - "我的研究方向是<strong>编译器与软硬件协同优化、大模型驱动编译优化与算子生成</strong>，围绕敏捷芯片设计与编译优化的软硬件协同形成三个相互耦合的方向：架构描述与探索发现并形式化可复用硬件能力；芯片设计语言与编译表达这些能力并将其综合为具体实现；编译优化与 LLM 系统持续改进编译、执行和协同设计流程。"
-      - "<strong>当前算子模型与智能体工作。</strong> 在 ByteDance Seed，我创建面向数据流架构芯片、覆盖算子编程与优化任务的可扩展 Benchmark，构建多编译路径的分层知识与技能系统，以及全场景的数据采集与训练工作流，以持续演进模型能力。最终目标是构建一套方法与流程，使模型与智能体能够快速具备面向新芯片架构的专家级算子优化能力。"
-      - "<strong>架构描述与探索。</strong> 我结合编译分析、形式化方法和架构 DSL，表示并搜索设计空间，并将定制硬件能力连接到可编程软件。ISAMORE (<a href='https://doi.org/10.1145/3779212.3790162'>DOI</a>) 通过对等价程序片段进行反合一发现可复用自定义指令；ScaleISA (<a href='https://doi.org/10.1145/3845814.3850048'>DOI</a>, ASPLOS 2027) 是 ISAMORE 的 MLIR 拓展，通过多层次 e-graph 反合一发现可扩展自定义指令；Cayman (<a href='https://doi.org/10.1109/DAC63849.2025.11132875'>DOI</a>) 从完整应用中发现加速器机会，并协同优化控制流与数据访问；APS (<a href='https://doi.org/10.1109/ICCAD66269.2025.11240817'>DOI</a>, <a href='https://github.com/pku-liang/APS'>GitHub</a>) 和 Aquas (<a href='/assets/pdf/aquas_iccad.pdf'>ICCAD 2026</a>) 通过 DSL 描述定制架构，并以完整软硬件编译栈暴露其可编程能力。"
-      - "<strong>芯片设计语言与编译。</strong> 我在多个抽象层次设计领域专用语言和中间表示，并提出编译与综合 pass，用于优化时序、微架构、实现选择、映射与调度。Hector (<a href='https://doi.org/10.1145/3508352.3549370'>DOI</a>, <a href='https://github.com/pku-liang/Hector'>GitHub</a>) 提供多层次 MLIR 基础；Cement (<a href='https://doi.org/10.1145/3626202.3637561'>DOI</a>) 与 Cement2 (<a href='https://arxiv.org/abs/2511.15073'>preprint</a>) 分别提出周期确定的 DSL 与时间事务抽象；Clay (<a href='https://doi.org/10.1109/ICCAD66269.2025.11240669'>DOI</a>) 实现微架构感知的 ASIP 指令；SkyEgg (<a href='/assets/pdf/skyegg_asplos27.pdf'>PDF</a>, ASPLOS 2027) 使用 e-graph 联合优化异构感知的实现选择与调度。"
-      - "<strong>编译优化与 LLM 系统。</strong> 我探索大模型推进编译与软硬件协同设计，并研究支撑大模型负载的编译与系统技术。EggMind (<a href='https://openreview.net/forum?id=8fwlTxDgf1'>OpenReview</a>, ICLR 2027) 使用大模型合成可复用的等价饱和策略，以实现规模化的编译器超优化探索；IntelliC (<a href='https://github.com/uv-xiao/IntelliC'>GitHub</a>) 研究面向人与模型协作的可检查编译表示；Spine (<a href='https://github.com/arch-of-shadow/spine'>GitHub</a>) 以验证边界约束从高层次架构意图到芯片设计的跨层协同生成；PTO Runtime (<a href='https://github.com/hw-native-sys/simpler'>GitHub</a>) 面向 Ascend 芯片和灵衢 SuperPod，支持编译任务图的动态算子融合与分布式执行；Hive (<a href='https://arxiv.org/abs/2604.17353'>preprint</a>) 提供多智能体推理基础设施。"
-    diagram:
-      compact: true
-      current_work:
-        title: "实习课题：面向新领域、长任务的芯片算子自动优化Agent"
-        items:
-          - "可扩展数据流芯片算子 Benchmark"
-          - "多编译路径的分层知识与技能系统"
-          - "全场景的数据采集与训练工作流"
-      classes:
-        - title: 架构描述与探索
-          summary_lines:
-            - "使用编译分析、形式化方法与 DSL"
-            - "描述并探索"
-            - "架构设计空间。"
-          works:
-            - { name: ISAMORE, tag: "ASPLOS '26", link: "https://doi.org/10.1145/3779212.3790162" }
-            - { name: ScaleISA, tag: "ASPLOS '27", link: "https://doi.org/10.1145/3845814.3850048" }
-            - { name: Cayman, tag: "DAC '25", link: "https://doi.org/10.1109/DAC63849.2025.11132875" }
-            - { name: APS, tag: "ICCAD '25", link: "https://doi.org/10.1109/ICCAD66269.2025.11240817" }
-            - { name: Aquas, tag: "ICCAD '26", link: "/assets/pdf/aquas_iccad.pdf" }
-        - title: 芯片设计语言与编译
-          summary_lines:
-            - "领域专用语言、多层次 IR 与编译栈"
-            - "将架构意图综合为硬件。"
-          works:
-            - { name: Hector, tag: "ICCAD '22", link: "https://doi.org/10.1145/3508352.3549370" }
-            - { name: Cement, tag: "FPGA '24", link: "https://doi.org/10.1145/3626202.3637561" }
-            - { name: Cement2, tag: "preprint", link: "https://arxiv.org/abs/2511.15073" }
-            - { name: Clay, tag: "ICCAD '25", link: "https://doi.org/10.1109/ICCAD66269.2025.11240669" }
-            - { name: SkyEgg, tag: "ASPLOS '27", link: "/assets/pdf/skyegg_asplos27.pdf" }
-        - title: 编译优化与 LLM 系统
-          summary_lines:
-            - "大模型推进编译与协同设计，"
-            - "编译器 / 运行时系统"
-            - "支撑 LLM 执行。"
-          works:
-            - { name: EggMind, tag: "ICLR '27", link: "https://openreview.net/forum?id=8fwlTxDgf1" }
-            - { name: IntelliC, tag: "GitHub", link: "https://github.com/uv-xiao/IntelliC" }
-            - { name: Spine, tag: "GitHub", link: "https://github.com/arch-of-shadow/spine" }
-            - { name: PTO Runtime, tag: "GitHub", link: "https://github.com/hw-native-sys/simpler" }
-            - { name: Hive, tag: "preprint", link: "https://arxiv.org/abs/2604.17353" }
+      - "<strong>当前工作。</strong> 在 ByteDance Seed，我围绕数据流等新型芯片架构，构建了一套端到端的 Agent 与后训练体系，贯通评测环境、芯片工具链、测试时扩展（TTS）与模型训练四个层面。在系统与工具链侧，搭建了覆盖真实芯片与同构虚拟芯片的可扩展评测基准（内置机械防作弊、理论峰值评分与数值精度校验），并配合经真实硅片校准的微架构仿真器与 Lean 4 形式化验证闭环，为 Agent 提供高速、可验证的反馈；在模型侧，将分层硬件知识、Playbook 与 Copilot 式测试时扩展，与 SFT、合模、在线蒸馏（OPD）及真卡 RL 深度结合，并通过多 Agent 实验与异构资源编排实现持续迭代。整体目标是沉淀一套可复用的方法论与工程体系，让模型和 Agent 能够在新芯片架构上快速获得专家级的编程、验证与优化能力。"
+      - "<strong>架构描述与探索。</strong> 我结合编译分析、形式化方法和架构 DSL，表示并搜索设计空间，并将定制硬件能力连接到可编程软件。<a href='https://doi.org/10.1145/3779212.3790162'>ISAMORE</a>（ASPLOS 2026）通过对等价程序片段进行反合一发现可复用自定义指令；<a href='https://doi.org/10.1145/3845814.3850048'>ScaleISA</a>（ASPLOS 2027）是 ISAMORE 的 MLIR 拓展，通过多层次 e-graph 反合一发现可扩展自定义指令；<a href='https://doi.org/10.1109/DAC63849.2025.11132875'>Cayman</a>（DAC 2025）从完整应用中发现加速器机会，并协同优化控制流与数据访问；<a href='https://doi.org/10.1109/ICCAD66269.2025.11240817'>APS</a>（ICCAD 2025）与<a href='/assets/pdf/aquas_iccad.pdf'>Aquas</a>（ICCAD 2026）通过 DSL 描述定制架构，并以完整软硬件编译栈暴露其可编程能力。"
+      - "<strong>芯片设计语言与编译。</strong> 我在多个抽象层次设计领域专用语言和中间表示，并提出编译与综合 pass，用于优化时序、微架构、实现选择、映射与调度。<a href='https://doi.org/10.1145/3508352.3549370'>Hector</a>（ICCAD 2022）提供多层次 MLIR 基础；<a href='https://doi.org/10.1145/3626202.3637561'>Cement</a>（FPGA 2024）与 <a href='https://arxiv.org/abs/2511.15073'>Cement2</a> 分别提出周期确定的 DSL 与时间事务抽象；<a href='https://doi.org/10.1109/ICCAD66269.2025.11240669'>Clay</a>（ICCAD 2025）实现微架构感知的 ASIP 指令；<a href='/assets/pdf/skyegg_asplos27.pdf'>SkyEgg</a>（ASPLOS 2027）使用 e-graph 联合优化异构感知的实现选择与调度。"
+      - "<strong>编译优化与 LLM 系统。</strong> 我探索大模型推进编译与软硬件协同设计，并研究支撑大模型负载的编译与系统技术。<a href='https://openreview.net/forum?id=8fwlTxDgf1'>EggMind</a>（ICLR 2027）使用大模型合成可复用的等价饱和策略，以实现规模化的编译器超优化探索；<a href='https://github.com/uv-xiao/IntelliC'>IntelliC</a> 研究面向人与模型协作的可检查编译表示；<a href='https://github.com/arch-of-shadow/spine'>Spine</a> 以验证边界约束从高层次架构意图到芯片设计的跨层协同生成；<a href='https://github.com/hw-native-sys/simpler'>PTO Runtime</a> 面向 Ascend 芯片和灵衢 SuperPod，支持编译任务图的动态算子融合与分布式执行；<a href='https://arxiv.org/abs/2604.17353'>Hive</a> 提供多智能体推理基础设施。"
 - title: 代表性论文
   type: time_table
   contents:
-    - title: "EggMind: Taming Equality Saturation by Synthesizing Reusable Strategies"
+    - title: "<a href='https://openreview.net/forum?id=8fwlTxDgf1'>EggMind: Taming Equality Saturation by Synthesizing Reusable Strategies</a>"
       institution: ICLR 2027
       year: 2027
       description:
         - "Chenyun Yin*, Youwei Xiao*, Yuze Luo, Yuyang Zou, Yun Liang (*共同一作)"
-    - title: "ScaleISA: Customizing Scalable Instructions via Multi-Level E-Graph Anti-Unification"
+    - title: "<a href='https://doi.org/10.1145/3845814.3850048'>ScaleISA: Customizing Scalable Instructions via Multi-Level E-Graph Anti-Unification</a>"
       institution: ASPLOS 2027
       year: 2027
       description:
         - "Yitian Sun, Youwei Xiao, Yuyang Zou, Chenyun Yin, Yun Liang"
-    - title: "SkyEgg: Heterogeneity-Aware Hardware Synthesis via Equality Saturation"
+    - title: "<a href='/assets/pdf/skyegg_asplos27.pdf'>SkyEgg: Heterogeneity-Aware Hardware Synthesis via Equality Saturation</a>"
       institution: ASPLOS 2027
       year: 2027
       description:
         - "Yuyang Zou*, Youwei Xiao*, Yitian Sun, Yun Liang (*共同一作)"
-    - title: "Hive: A Multi-Agent Infrastructure for Algorithm- and Task-Level Scaling"
+    - title: "<a href='https://arxiv.org/abs/2604.17353'>Hive: A Multi-Agent Infrastructure for Algorithm- and Task-Level Scaling</a>"
       institution: arXiv 预印本
       year: 2026
       description:
         - "Zizhang Luo, Yuhao Luo, Youwei Xiao, Yansong Xu, Runlin Guo, Yun Liang"
-    - title: "ISAMORE: Finding Reusable Instructions via E-Graph Anti-Unification"
+    - title: "<a href='https://doi.org/10.1145/3779212.3790162'>ISAMORE: Finding Reusable Instructions via E-Graph Anti-Unification</a>"
       institution: ASPLOS 2026 (最佳论文奖，5/1048)
       year: 2026
       description:
         - "Youwei Xiao, Chenyun Yin, Yitian Sun, Yun Liang"
-    - title: "APS: Open-Source Hardware-Software Co-Design Framework for Agile Processor Specialization"
+    - title: "<a href='https://doi.org/10.1109/ICCAD66269.2025.11240817'>APS: Open-Source Hardware-Software Co-Design Framework for Agile Processor Specialization</a>"
       institution: ICCAD 2025 (邀请论文)
       year: 2025
       description:
         - "Youwei Xiao, Yuyang Zou, Yansong Xu, et al."
-    - title: "Clay: High-level ASIP Framework for Flexible Microarchitecture-Aware Instruction Customization"
+    - title: "<a href='https://doi.org/10.1109/ICCAD66269.2025.11240669'>Clay: High-level ASIP Framework for Flexible Microarchitecture-Aware Instruction Customization</a>"
       institution: ICCAD 2025
       year: 2025
       description:
         - "Weijie Peng*, Youwei Xiao*, Yuyang Zou, et al. (*共同一作)"
-    - title: "Cayman: Custom Accelerator Generation with Control Flow and Data Access Optimization"
+    - title: "<a href='https://doi.org/10.1109/DAC63849.2025.11132875'>Cayman: Custom Accelerator Generation with Control Flow and Data Access Optimization</a>"
       institution: DAC 2025
       year: 2025
       description:
         - "Youwei Xiao, Fan Cui, Zizhang Luo, Weijie Peng, Yun Liang"
-    - title: "Cement: Streamlining FPGA Hardware Design with Cycle-Deterministic eHDL and Synthesis"
+    - title: "<a href='https://doi.org/10.1145/3626202.3637561'>Cement: Streamlining FPGA Hardware Design with Cycle-Deterministic eHDL and Synthesis</a>"
       institution: FPGA 2024
       year: 2024
       description:
         - "Youwei Xiao, Zizhang Luo, Kexing Zhou, Yun Liang"
-    - title: "HECTOR: A Multi-Level Intermediate Representation for Hardware Synthesis Methodologies"
+    - title: "<a href='https://doi.org/10.1145/3508352.3549370'>HECTOR: A Multi-Level Intermediate Representation for Hardware Synthesis Methodologies</a>"
       institution: ICCAD 2022
       year: 2022
       description:

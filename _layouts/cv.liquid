@@ -33,7 +33,7 @@ layout: default
     <div class="cv">
       {% for entry in cv_entries %}
         <a class="anchor" id="{{ entry.title }}"></a>
-        <div class="card mt-3 p-3{% if entry.type == 'research_story' %} cv-research-card{% endif %}">
+        <div class="card mt-3 p-3">
           <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>
           <div>
             {% if entry.type == 'list' %}

@@ -32,109 +32,69 @@
       location: Beijing, China
       year: June 2026 - Present
       description:
-        - "Created an extensible benchmark of kernel programming and optimization tasks for dataflow-architecture chips."
-        - "Developed a layered knowledge and skill system across multiple compilation paths and full-spectrum data collection and training workflows for continual model evolution."
-        - "Pursuing the ultimate goal of developing a methodology and workflow that enable models and agents to rapidly acquire expert-level kernel optimization capabilities for new chip architectures."
+        - "Build an end-to-end agent and post-training stack for dataflow and emerging chip architectures—spanning evaluation environments, chip toolchains, test-time scaling, and model training."
+        - "Develop extensible real-silicon and isomorphic virtual-chip benchmarks (with mechanical anti-cheat, roofline scoring, and precision verification), a silicon-calibrated microarchitecture simulator, and a Lean 4 formal verification loop."
+        - "Integrate layered hardware skills, playbooks, and Copilot-driven test-time scaling with SFT, model merging, on-policy distillation, and real-silicon RL, coordinated via multi-agent experimentation and resource orchestration."
+        - "Goal: a repeatable methodology for models and agents to rapidly acquire expert-level programming, verification, and optimization capabilities on brand-new chip architectures."
 
 - title: Research
   type: research_story
   contents:
     paragraphs:
       - "My research follows a <strong>compiler-driven approach to agile hardware-software co-design</strong>. Three coupled threads form a closed loop: architecture description and exploration discovers and formalizes reusable hardware capabilities; chip DSL and compilation express those capabilities and lower them into implementations; compiler optimization and LLM systems improve the resulting compiler, execution, and co-design workflows."
-      - "<strong>Current kernel model and agent work.</strong> At ByteDance Seed, I create an extensible benchmark of kernel programming and optimization tasks for dataflow-architecture chips, develop a layered knowledge and skill system across multiple compilation paths, and build full-spectrum data collection and training workflows for continual model evolution. The ultimate goal is a methodology and workflow that enable models and agents to rapidly acquire expert-level kernel optimization capabilities for new chip architectures."
-      - "<strong>Architecture description and exploration.</strong> I combine compiler analysis, formal methods, and architecture DSLs to represent and search design spaces while connecting customized hardware capabilities to programmable software. ISAMORE (<a href='https://doi.org/10.1145/3779212.3790162'>DOI</a>) discovers reusable custom instructions by anti-unifying equivalent program fragments; ScaleISA (<a href='https://doi.org/10.1145/3845814.3850048'>DOI</a>, ASPLOS 2027) extends ISAMORE to MLIR and identifies scalable instructions with multi-level e-graph anti-unification; Cayman (<a href='https://doi.org/10.1109/DAC63849.2025.11132875'>DOI</a>) identifies accelerator opportunities in complete applications while co-optimizing control flow and data access; APS (<a href='https://doi.org/10.1109/ICCAD66269.2025.11240817'>DOI</a>, <a href='https://github.com/pku-liang/APS'>GitHub</a>) and Aquas (<a href='/assets/pdf/aquas_iccad.pdf'>ICCAD 2026</a>) describe customized architectures through DSLs and expose them through complete hardware/software compiler stacks."
-      - "<strong>Chip DSL and compilation.</strong> I create DSLs and intermediate representations at multiple abstraction levels, then develop compilation and synthesis passes that optimize timing, microarchitecture, implementation selection, mapping, and scheduling. Hector (<a href='https://doi.org/10.1145/3508352.3549370'>DOI</a>, <a href='https://github.com/pku-liang/Hector'>GitHub</a>) provides multi-level MLIR foundations; Cement (<a href='https://doi.org/10.1145/3626202.3637561'>DOI</a>) and Cement2 (<a href='https://arxiv.org/abs/2511.15073'>preprint</a>) introduce cycle-deterministic DSL and temporal-transaction abstractions; Clay (<a href='https://doi.org/10.1109/ICCAD66269.2025.11240669'>DOI</a>) makes ASIP instructions microarchitecture-aware; SkyEgg (<a href='/assets/pdf/skyegg_asplos27.pdf'>PDF</a>, ASPLOS 2027) jointly optimizes heterogeneity-aware implementation selection and scheduling with e-graphs."
-      - "<strong>Compiler optimization and LLM systems.</strong> I explore LLMs for compiler and hardware-software co-design workflows, together with compiler and system support for LLM workloads. EggMind (<a href='https://openreview.net/forum?id=8fwlTxDgf1'>OpenReview</a>, ICLR 2027) synthesizes reusable equality-saturation strategies; IntelliC (<a href='https://github.com/uv-xiao/IntelliC'>GitHub</a>) studies inspectable representations for human-model compilation; Spine (<a href='https://github.com/arch-of-shadow/spine'>GitHub</a>) organizes verification-bounded cross-layer co-synthesis; PTO Runtime (<a href='https://github.com/hw-native-sys/simpler'>GitHub</a>) supports dynamic kernel fusion and distributed execution of compiled task graphs on Ascend chips and LingQu SuperPods; Hive (<a href='https://arxiv.org/abs/2604.17353'>preprint</a>) provides multi-agent inference infrastructure."
-    diagram:
-      current_work:
-        title: "Internship topic: Agent for automated chip-kernel optimization across new domains and long-horizon tasks"
-        items:
-          - "Extensible dataflow-chip kernel benchmark"
-          - "Multi-path layered knowledge & skills"
-          - "Full-spectrum data & training workflows"
-      classes:
-        - title: Architecture description & exploration
-          summary_lines:
-            - "Analysis, formal methods, and DSLs"
-            - "describe and explore architecture"
-            - "design spaces."
-          works:
-            - { name: ISAMORE, tag: "ASPLOS '26", link: "https://doi.org/10.1145/3779212.3790162" }
-            - { name: ScaleISA, tag: "ASPLOS '27", link: "https://doi.org/10.1145/3845814.3850048" }
-            - { name: Cayman, tag: "DAC '25", link: "https://doi.org/10.1109/DAC63849.2025.11132875" }
-            - { name: APS, tag: "ICCAD '25", link: "https://doi.org/10.1109/ICCAD66269.2025.11240817" }
-            - { name: Aquas, tag: "ICCAD '26", link: "/assets/pdf/aquas_iccad.pdf" }
-        - title: Chip DSL & compilation
-          summary_lines:
-            - "DSLs, multi-level IRs, and compiler"
-            - "stacks lower architecture intent into"
-            - "hardware."
-          works:
-            - { name: Hector, tag: "ICCAD '22", link: "https://doi.org/10.1145/3508352.3549370" }
-            - { name: Cement, tag: "FPGA '24", link: "https://doi.org/10.1145/3626202.3637561" }
-            - { name: Cement2, tag: "preprint", link: "https://arxiv.org/abs/2511.15073" }
-            - { name: Clay, tag: "ICCAD '25", link: "https://doi.org/10.1109/ICCAD66269.2025.11240669" }
-            - { name: SkyEgg, tag: "ASPLOS '27", link: "/assets/pdf/skyegg_asplos27.pdf" }
-        - title: Compiler optimization & LLM systems
-          summary_lines:
-            - "LLMs advance compiler and co-design"
-            - "workflows; compiler/runtime systems"
-            - "support LLM execution."
-          works:
-            - { name: EggMind, tag: "ICLR '27", link: "https://openreview.net/forum?id=8fwlTxDgf1" }
-            - { name: IntelliC, tag: "GitHub", link: "https://github.com/uv-xiao/IntelliC" }
-            - { name: Spine, tag: "GitHub", link: "https://github.com/arch-of-shadow/spine" }
-            - { name: PTO Runtime, tag: "GitHub", link: "https://github.com/hw-native-sys/simpler" }
-            - { name: Hive, tag: "preprint", link: "https://arxiv.org/abs/2604.17353" }
+      - "<strong>Current work.</strong> At ByteDance Seed, I build an end-to-end agent and post-training stack for dataflow and emerging chip architectures—spanning evaluation environments, chip toolchains, test-time scaling, and model training. On the systems side, it combines extensible real-silicon and isomorphic virtual-chip benchmarks (with mechanical anti-cheat, roofline scoring, and precision verification) with a silicon-calibrated microarchitecture simulator and a Lean 4 formal verification loop that give agents fast, rigorous feedback. On the model side, it integrates layered hardware skills, playbooks, and Copilot-driven test-time scaling with SFT, model merging, on-policy distillation, and real-silicon RL, coordinated via multi-agent experimentation and resource orchestration. The goal is a repeatable methodology that enables models and agents to rapidly acquire expert-level programming, verification, and optimization capabilities on brand-new chip architectures."
+      - "<strong>Architecture description and exploration.</strong> I combine compiler analysis, formal methods, and architecture DSLs to represent and search design spaces while connecting customized hardware capabilities to programmable software. <a href='https://doi.org/10.1145/3779212.3790162'>ISAMORE</a> (ASPLOS 2026) discovers reusable custom instructions by anti-unifying equivalent program fragments; <a href='https://doi.org/10.1145/3845814.3850048'>ScaleISA</a> (ASPLOS 2027) extends ISAMORE to MLIR and identifies scalable instructions with multi-level e-graph anti-unification; <a href='https://doi.org/10.1109/DAC63849.2025.11132875'>Cayman</a> (DAC 2025) identifies accelerator opportunities in complete applications while co-optimizing control flow and data access; <a href='https://doi.org/10.1109/ICCAD66269.2025.11240817'>APS</a> (ICCAD 2025) and <a href='/assets/pdf/aquas_iccad.pdf'>Aquas</a> (ICCAD 2026) describe customized architectures through DSLs and expose them through complete hardware/software compiler stacks."
+      - "<strong>Chip DSL and compilation.</strong> I create DSLs and intermediate representations at multiple abstraction levels, then develop compilation and synthesis passes that optimize timing, microarchitecture, implementation selection, mapping, and scheduling. <a href='https://doi.org/10.1145/3508352.3549370'>Hector</a> (ICCAD 2022) provides multi-level MLIR foundations; <a href='https://doi.org/10.1145/3626202.3637561'>Cement</a> (FPGA 2024) and <a href='https://arxiv.org/abs/2511.15073'>Cement2</a> introduce cycle-deterministic DSL and temporal-transaction abstractions; <a href='https://doi.org/10.1109/ICCAD66269.2025.11240669'>Clay</a> (ICCAD 2025) makes ASIP instructions microarchitecture-aware; <a href='/assets/pdf/skyegg_asplos27.pdf'>SkyEgg</a> (ASPLOS 2027) jointly optimizes heterogeneity-aware implementation selection and scheduling with e-graphs."
+      - "<strong>Compiler optimization and LLM systems.</strong> I explore LLMs for compiler and hardware-software co-design workflows, together with compiler and system support for LLM workloads. <a href='https://openreview.net/forum?id=8fwlTxDgf1'>EggMind</a> (ICLR 2027) synthesizes reusable equality-saturation strategies; <a href='https://github.com/uv-xiao/IntelliC'>IntelliC</a> studies inspectable representations for human-model compilation; <a href='https://github.com/arch-of-shadow/spine'>Spine</a> organizes verification-bounded cross-layer co-synthesis; <a href='https://github.com/hw-native-sys/simpler'>PTO Runtime</a> supports dynamic kernel fusion and distributed execution of compiled task graphs on Ascend chips and LingQu SuperPods; <a href='https://arxiv.org/abs/2604.17353'>Hive</a> provides multi-agent inference infrastructure."
 - title: Selected Publications
   type: time_table
   contents:
-    - title: "EggMind: Taming Equality Saturation by Synthesizing Reusable Strategies"
+    - title: "<a href='https://openreview.net/forum?id=8fwlTxDgf1'>EggMind: Taming Equality Saturation by Synthesizing Reusable Strategies</a>"
       institution: ICLR 2027
       year: 2027
       description:
         - "Chenyun Yin*, Youwei Xiao*, Yuze Luo, Yuyang Zou, Yun Liang (*Equal contribution)"
-    - title: "ScaleISA: Customizing Scalable Instructions via Multi-Level E-Graph Anti-Unification"
+    - title: "<a href='https://doi.org/10.1145/3845814.3850048'>ScaleISA: Customizing Scalable Instructions via Multi-Level E-Graph Anti-Unification</a>"
       institution: ASPLOS 2027
       year: 2027
       description:
         - "Yitian Sun, Youwei Xiao, Yuyang Zou, Chenyun Yin, Yun Liang"
-    - title: "SkyEgg: Heterogeneity-Aware Hardware Synthesis via Equality Saturation"
+    - title: "<a href='/assets/pdf/skyegg_asplos27.pdf'>SkyEgg: Heterogeneity-Aware Hardware Synthesis via Equality Saturation</a>"
       institution: ASPLOS 2027
       year: 2027
       description:
         - "Yuyang Zou*, Youwei Xiao*, Yitian Sun, Yun Liang (*Equal contribution)"
-    - title: "Hive: A Multi-Agent Infrastructure for Algorithm- and Task-Level Scaling"
+    - title: "<a href='https://arxiv.org/abs/2604.17353'>Hive: A Multi-Agent Infrastructure for Algorithm- and Task-Level Scaling</a>"
       institution: arXiv preprint
       year: 2026
       description:
         - "Zizhang Luo, Yuhao Luo, Youwei Xiao, Yansong Xu, Runlin Guo, Yun Liang"
-    - title: "ISAMORE: Finding Reusable Instructions via E-Graph Anti-Unification"
+    - title: "<a href='https://doi.org/10.1145/3779212.3790162'>ISAMORE: Finding Reusable Instructions via E-Graph Anti-Unification</a>"
       institution: ASPLOS 2026 (Best Paper Award, 5/1048)
       year: 2026
       description:
         - "Youwei Xiao, Chenyun Yin, Yitian Sun, Yun Liang"
-    - title: "APS: Open-Source Hardware-Software Co-Design Framework for Agile Processor Specialization"
+    - title: "<a href='https://doi.org/10.1109/ICCAD66269.2025.11240817'>APS: Open-Source Hardware-Software Co-Design Framework for Agile Processor Specialization</a>"
       institution: ICCAD 2025 (Invited Paper)
       year: 2025
       description:
         - "Youwei Xiao, Yuyang Zou, Yansong Xu, et al."
-    - title: "Clay: High-level ASIP Framework for Flexible Microarchitecture-Aware Instruction Customization"
+    - title: "<a href='https://doi.org/10.1109/ICCAD66269.2025.11240669'>Clay: High-level ASIP Framework for Flexible Microarchitecture-Aware Instruction Customization</a>"
       institution: ICCAD 2025
       year: 2025
       description:
         - "Weijie Peng*, Youwei Xiao*, Yuyang Zou, et al. (*Equal contribution)"
-    - title: "Cayman: Custom Accelerator Generation with Control Flow and Data Access Optimization"
+    - title: "<a href='https://doi.org/10.1109/DAC63849.2025.11132875'>Cayman: Custom Accelerator Generation with Control Flow and Data Access Optimization</a>"
       institution: DAC 2025
       year: 2025
       description:
         - "Youwei Xiao, Fan Cui, Zizhang Luo, Weijie Peng, Yun Liang"
-    - title: "Cement: Streamlining FPGA Hardware Design with Cycle-Deterministic eHDL and Synthesis"
+    - title: "<a href='https://doi.org/10.1145/3626202.3637561'>Cement: Streamlining FPGA Hardware Design with Cycle-Deterministic eHDL and Synthesis</a>"
       institution: FPGA 2024
       year: 2024
       description:
         - "Youwei Xiao, Zizhang Luo, Kexing Zhou, Yun Liang"
-    - title: "HECTOR: A Multi-Level Intermediate Representation for Hardware Synthesis Methodologies"
+    - title: "<a href='https://doi.org/10.1145/3508352.3549370'>HECTOR: A Multi-Level Intermediate Representation for Hardware Synthesis Methodologies</a>"
       institution: ICCAD 2022
       year: 2022
       description:
