@@ -208,7 +208,7 @@ ul.task-list input[type="checkbox"] {
 }
 
 .profile.about-profile .more-info {
-  font-family: 'Share Tech', sans-serif;
+  font-family: 'Share Tech', $zh-font-family;
   color: var(--global-text-color);
   line-height: 1.25;
   transform: translateX(0.35rem);
@@ -223,9 +223,14 @@ ul.task-list input[type="checkbox"] {
   }
 
   .profile-name-zh {
-    font-family: "PingFang SC", "Noto Sans CJK SC", "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+    font-family: $zh-font-family;
     font-weight: 500;
   }
+}
+
+:lang(zh-CN) .profile.about-profile .more-info,
+:lang(zh) .profile.about-profile .more-info {
+  line-height: 1.55;
 }
 
 .post p.availability {
@@ -308,7 +313,7 @@ ul.task-list input[type="checkbox"] {
   background-color: var(--global-bg-color);
   opacity: 0.95;
   a{
-    font-family: "Indie Flower", "LXGW WenKai Screen", "LXGW WenKai", "Noto Serif CJK SC", sans-serif;
+    font-family: "Indie Flower", $zh-font-family;
   }
 }
 
@@ -348,7 +353,7 @@ ul.task-list input[type="checkbox"] {
 }
 
 .navbar .site-language-switch a {
-  font-family: 'Share Tech', "LXGW WenKai Screen", "Noto Serif CJK SC", sans-serif;
+  font-family: 'Share Tech', $zh-font-family;
 }
 
 .navbar .dropdown-menu {
@@ -672,7 +677,7 @@ footer.sticky-bottom {
     }
 
     h3 {
-      font-family: "Indie Flower"
+      font-family: "Indie Flower", $zh-font-family;
     }
 
     a {
@@ -984,7 +989,7 @@ html.transition *:after {
 .post {
   h1{
     color: var(--global-theme-color);
-    font-family: "Indie Flower";
+    font-family: "Indie Flower", $zh-font-family;
   }
   .post-meta {
     color: var(--global-text-color-light);
