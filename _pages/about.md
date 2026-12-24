@@ -38,14 +38,14 @@ My current work creates an **extensible benchmark of kernel programming and opti
 
 - [ISAMORE](https://doi.org/10.1145/3779212.3790162) (ASPLOS 2026 Best Paper) discovers reusable custom instructions from equivalent program fragments.
 - [ScaleISA](https://doi.org/10.1145/3845814.3850048) (ASPLOS 2027) extends that line to MLIR, identifying scalable instructions by multi-level e-graph anti-unification.
-- [Cayman](https://doi.org/10.1109/DAC63849.2025.11132875) identifies accelerator opportunities in complete applications while co-optimizing control flow and data access.
-- [APS/Aquas](https://aps.ericlyun.me) describes customized architectures through DSLs and exposes them through complete hardware/software compiler stacks.
+- [Cayman](https://doi.org/10.1109/DAC63849.2025.11132875) (DAC 2025) identifies accelerator opportunities in complete applications while co-optimizing control flow and data access.
+- [APS/Aquas](https://aps.ericlyun.me) (ICCAD 2025/2026) describes customized architectures through DSLs and exposes them through complete hardware/software compiler stacks.
 
 **Chip DSL and compilation.** I design DSLs and intermediate representations at multiple abstraction levels, then build compilation and synthesis passes for timing, microarchitecture, implementation selection, mapping, and scheduling.
 
-- [Hector](https://github.com/pku-liang/Hector) provides a multi-level MLIR foundation for hardware synthesis.
-- [Cement](https://github.com/pku-liang/Cement) couples the cycle-deterministic CmtHDL DSL with the CmtC compiler for timing analysis and control synthesis.
-- Clay automates microarchitecture-aware ASIP instruction customization.
+- [Hector](https://github.com/pku-liang/Hector) (ICCAD 2022) provides a multi-level MLIR foundation for hardware synthesis.
+- [Cement](https://github.com/pku-liang/Cement) (FPGA 2024) couples the cycle-deterministic CmtHDL DSL with the CmtC compiler for timing analysis and control synthesis.
+- [Clay](https://doi.org/10.1109/ICCAD66269.2025.11240669) (ICCAD 2025) automates microarchitecture-aware ASIP instruction customization.
 - [SkyEgg](/assets/pdf/skyegg_asplos27.pdf) (ASPLOS 2027) jointly optimizes heterogeneity-aware implementation selection and scheduling with e-graphs.
 
 **Compiler optimization and LLM systems.**

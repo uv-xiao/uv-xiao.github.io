@@ -38,14 +38,14 @@ social: true
 
 - [ISAMORE](https://doi.org/10.1145/3779212.3790162)（ASPLOS 2026 最佳论文）从等价程序片段中发现可复用自定义指令。
 - [ScaleISA](https://doi.org/10.1145/3845814.3850048)（ASPLOS 2027）是 ISAMORE 的 MLIR 拓展，通过多层次 e-graph 反合一发现可扩展自定义指令。
-- [Cayman](https://doi.org/10.1109/DAC63849.2025.11132875) 从完整应用中发现加速器机会，并协同优化控制流和数据访问。
-- [APS/Aquas](https://aps.ericlyun.me) 通过 DSL 描述定制架构，并以完整软硬件编译栈暴露其可编程能力。
+- [Cayman](https://doi.org/10.1109/DAC63849.2025.11132875)（DAC 2025）从完整应用中发现加速器机会，并协同优化控制流和数据访问。
+- [APS/Aquas](https://aps.ericlyun.me)（ICCAD 2025/2026）通过 DSL 描述定制架构，并以完整软硬件编译栈暴露其可编程能力。
 
 **芯片设计语言与编译。** 我在多个抽象层次设计领域专用语言和中间表示，并编写编译与综合 pass，用于优化时序、微架构、实现选择、映射与调度。
 
-- [Hector](https://github.com/pku-liang/Hector) 为硬件综合提供多层次 MLIR 基础。
-- [Cement](https://github.com/pku-liang/Cement) 将周期确定的 CmtHDL 领域专用语言与具备时序分析、控制综合能力的 CmtC 编译器结合。
-- Clay 自动化微架构感知的 ASIP 指令定制。
+- [Hector](https://github.com/pku-liang/Hector)（ICCAD 2022）为硬件综合提供多层次 MLIR 基础。
+- [Cement](https://github.com/pku-liang/Cement)（FPGA 2024）将周期确定的 CmtHDL 领域专用语言与具备时序分析、控制综合能力的 CmtC 编译器结合。
+- [Clay](https://doi.org/10.1109/ICCAD66269.2025.11240669)（ICCAD 2025）自动化微架构感知的 ASIP 指令定制。
 - [SkyEgg](/assets/pdf/skyegg_asplos27.pdf)（ASPLOS 2027）使用 e-graph 联合优化异构感知的实现选择与调度。
 
 **编译优化与 LLM 系统。**
